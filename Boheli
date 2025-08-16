@@ -1,0 +1,16 @@
+ <!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Az én első weboldalam</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+    h1 { color: #0073e6; }
+    p { font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h1>Szia, ez az én weboldalam! 🎉</h1>
+  <p>Ezt teljesen ingyen készítettem a GitHub Pages segítségével.</p>
+</body>
+</html>
